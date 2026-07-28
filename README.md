@@ -44,6 +44,7 @@ AI tools can be categorized based on their primary functionalities:
 | [LangChain](https://github.com/hwchase17/langchain) | Framework for building AI-powered applications with LLMs.        | NLP                 |
 | [AutoML](https://cloud.google.com/automl)        | Automated machine learning platform.                              | Machine Learning    |
 | [DALL·E](https://openai.com/dall-e)             | AI-powered image generation tool from OpenAI.                     | Computer Vision     |
+| [GPT Image 2](https://gptimage2.asia/)          | AI image generation and editing for marketing, ecommerce, social media, and brand visuals. | Computer Vision     |
 
 > Want to add your AI tool to this list? See [Contributing](#-contributing)!
 
